@@ -42,7 +42,7 @@ export default function Contact() {
         lead="Ready to order, partner or just ask a question? Reach us any way you like."
       />
 
-      <section className="section section--dark">
+      <section className="section section--tint">
         <div className="container">
           <div className="contact">
             <div className="contact__info">
@@ -59,7 +59,14 @@ export default function Contact() {
               </div>
               <div className="cinfo reveal">
                 <h3>WhatsApp</h3>
-                <p><a href={COMPANY.whatsapp.link} target="_blank" rel="noopener">{COMPANY.whatsapp.display}</a></p>
+                <p>
+                  {COMPANY.whatsapp.map((w, i) => (
+                    <span key={w.link}>
+                      <a href={w.link} target="_blank" rel="noopener">{w.display}</a>
+                      {i < COMPANY.whatsapp.length - 1 && <br />}
+                    </span>
+                  ))}
+                </p>
               </div>
               <div className="cinfo reveal">
                 <h3>Email</h3>

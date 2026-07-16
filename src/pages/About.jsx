@@ -88,9 +88,8 @@ export default function About() {
               nutrient-dense feed, running biosecure layer farms, and supplying fresh eggs across Plateau
               State and beyond.
             </p>
-            {/* TODO: replace the title below with the founder's full name when available. */}
-            <p className="founder__name reveal">Founder &amp; CEO</p>
-            <p className="founder__role reveal">Shell &amp; Feathers Nig. Ltd</p>
+            <p className="founder__name reveal">Victoria Laya</p>
+            <p className="founder__role reveal">Founder &amp; CEO, Shell &amp; Feathers Nig. Ltd</p>
           </div>
         </div>
       </section>

@@ -34,7 +34,7 @@ export default function Footer() {
           <h4>Contact</h4>
           <a href={`tel:${COMPANY.phones[0].tel}`}>{COMPANY.phones[0].display}</a>
           <a href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a>
-          <a href={COMPANY.whatsapp.link} target="_blank" rel="noopener">WhatsApp us</a>
+          <a href={COMPANY.whatsapp[0].link} target="_blank" rel="noopener">WhatsApp us</a>
           <span className="footer-addr">Zawan Anguldi, Jos South, Plateau State</span>
         </div>
       </div>

@@ -7,14 +7,17 @@ export const COMPANY = {
   established: 2008,
   rc: "7142058",
   email: "shellandfeathers@gmail.com",
-  whatsapp: { display: "0701 272 2062", link: "https://wa.me/2347012722062" },
+  whatsapp: [
+    { display: "0701 272 2062", link: "https://wa.me/2347012722062" },
+    { display: "0703 005 3754", link: "https://wa.me/2347030053754" },
+  ],
   phones: [
     { display: "0803 601 6092", tel: "+2348036016092" },
     { display: "0707 589 8078", tel: "+2347075898078" },
     { display: "0701 272 2062", tel: "+2347012722062" },
   ],
   office:
-    "Opposite College of Mary Immaculate, Zawan Anguldi, adjacent Airport Fueling Station, Jos South, Plateau State, Nigeria.",
+    "Opposite College of Mary Immaculate, Zawan Anguldi, adjacent Dipdat Fueling Station, Jos South, Plateau State, Nigeria.",
   farm: "Gwash, Lamingo, Jos East, Plateau State, Nigeria.",
   socials: [
     { label: "Facebook", handle: "Shell and Feathers Poultry Farm", url: "https://facebook.com" },
