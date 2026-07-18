@@ -67,6 +67,11 @@ export const GALLERY = [
   { src: "/images/eggs-bulk.jpg", caption: "Daily egg output" },
   { src: "/images/office.jpg", caption: "Head office" },
   { src: "/images/farm-3.jpg", caption: "On the farm" },
+  { src: "/images/poultry-house-1.jpg", caption: "Inside the layer house" },
+  { src: "/images/poultry-house-2.jpg", caption: "Thousands of layers under one roof" },
+  { src: "/images/facility-exterior.jpg", caption: "Our poultry housing & water towers", cls: "gallery__item--wide" },
+  { src: "/images/eggs-stack.jpg", caption: "Eggs crated and ready for market", cls: "gallery__item--tall" },
+  { src: "/images/eggs-crates-2.jpg", caption: "Crates of eggs awaiting dispatch" },
 ];
 
 export const TESTIMONIALS = [
